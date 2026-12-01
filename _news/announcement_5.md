@@ -6,4 +6,4 @@ related_posts: false
 ---
 
 
-Paper accepted to WACV 2026
+Paper accepted to WACV 2027！
