@@ -13,6 +13,37 @@ We are always looking for motivated PhD students, Postdoctoral researchers, inte
 
 <br>
 
+<p style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: bold;">Open Position: EPSRC Fully Funded PhD Studentship with Arm (Deadline: 27 January 2027)</p>
+
+**Project:** Cross-Layer Performance Characterisation and Optimisation of Generative Visual AI Workloads on Arm CPUs
+
+We are offering a fully funded EPSRC PhD studentship in collaboration with Arm, starting in October 2027. We are looking for a talented and motivated PhD candidate to explore the next generation of sustainable and computationally efficient AI through software-hardware co-design, with opportunities to work closely with both academia and industry.
+
+**Research areas:**
+
+- Sustainable and Efficient AI
+- Software-Hardware Co-design
+- Visual Foundation Models
+- Vision-Language Models (VLMs)
+- AI Optimisation on General-purpose CPUs
+
+**Key details:**
+
+- **Funding:** Full tuition fees plus a UKRI standard stipend (indicatively £23,805 per year for 2026/27).
+- **Eligibility:** Both UK and international applicants are welcome. Successful international candidates will receive the same full funding package.
+- **Supervisors:** Dr Shanxin Yuan (QMUL) and an industrial supervisor at Arm.
+- **Industrial placement:** A fully funded placement of at least three months at Arm's Cambridge office.
+- **Application deadline:** 27 January 2027
+- **Start date:** October 2027
+- **Contact:** shanxin.yuan@qmul.ac.uk
+- **Details and application:** [FindAPhD project page](https://www.findaphd.com/phds/project/epsrc-idla-phd-studentship-cross-layer-performance-characterisation-and-optimisation-of-generative-visual-ai-workloads-on-arm-cpus/?p204020)
+
+Prospective applicants are encouraged to get in touch to discuss the opportunity before submitting a formal application.
+
+Please note that the number of international students who can be recruited is capped under EPSRC funding regulations, making competition for international places particularly strong. Outstanding international candidates are strongly encouraged to apply.
+
+<br>
+
 <p style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: bold;">Open Position: Fully Funded PhD Studentship (Deadline: 1 December 2026)</p>
 
 **Project:** Generative 3D Cell Morphable Model for Blood-Cell Morphodynamics

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted to ECCV 2026
+Paper accepted to ECCV 2026!
