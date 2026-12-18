@@ -6,4 +6,4 @@ related_posts: false
 ---
 
 
-Welcome Dragos, our new BBSRC-funded PhD student in spatial biology!
+Welcome Dragos, our new BBSRC-funded PhD student!
