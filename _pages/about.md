@@ -19,7 +19,18 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a Lecturer in Digital Environment at <a href="http://www.eecs.qmul.ac.uk/">School of Electronic Engineering and Computer Science</a>, <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>， where I lead the <strong>Motion AI Lab</strong>. I hold a PhD from Imperial College London, where my research focused on hand pose estimation. My research interests are machine learning and computer vision, particularly 3D digital humans and motion intelligence. I am an Associate Editor for The Visual Computer journal. I regularly review for major computer vision conferences (CVPR, ICCV, ECCV, and NeurIPS) and related journals (TPAMI, IJCV and TIP).
+
+I am a Lecturer in Digital Environment at <a href="http://www.eecs.qmul.ac.uk/">School of Electronic Engineering and Computer Science</a>, <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>, where I lead the **Motion and Deformation Lab**. I received my PhD from Imperial College London, where I worked on hand pose estimation.
+
+My research aims to perceive, model and predict **deformable 3D structures in motion**, from human bodies, faces and hands to biological cells, and to transfer these models to robots. My research interests include:
+
+- **3D computer vision:** 3D reconstruction and modelling of deformable structures
+- **Motion intelligence:** human motion capture and generation; human-to-robot motion retargeting
+- **Robotics and embodied AI:** dexterous manipulation, learning from human demonstration, tactile and force sensing
+- **Vision-language models and efficient AI:** hardware-aware learning and efficient inference on edge devices
+- **AI for the life sciences:** advanced 3D cell models for biomedical imaging and spatial transcriptomics
+
+I am an Associate Editor of *The Visual Computer*, and I regularly review for CVPR, ICCV, ECCV, NeurIPS, TPAMI, IJCV and TIP.
 
 
 
