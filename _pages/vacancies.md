@@ -44,6 +44,31 @@ Please note that the number of international students who can be recruited is ca
 
 <br>
 
+<p style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: bold;">Open Position: KTP Postdoctoral Research Associate in AI and Digital Twins (Deadline: 12 January 2027)</p>
+
+We are hiring a KTP Postdoctoral Research Associate to bridge the gap between academic research and commercial innovation. You will join a Knowledge Transfer Partnership (KTP) between Queen Mary University of London and Techserve Resource Management Ltd, co-funded by Innovate UK, and lead the development and commercialisation of an AI-enabled digital twin platform that will transform workplace and commercial property management.
+
+This is an excellent opportunity to work at the intersection of academia and industry and develop expertise in:
+
+- Digital twins and multimodal data fusion
+- Machine learning and predictive analytics
+- Natural language processing and large language models (LLMs)
+- Explainable AI and intelligent decision-making
+
+We welcome candidates with an MSc or PhD in Machine Learning, Data Science, Computer Science or a related discipline.
+
+**Key details:**
+
+- **Location:** London
+- **Duration:** 24 months, full-time
+- **Salary:** £39,187 to £52,790 per annum
+- **Personal development budget:** up to £4,000
+- **Application deadline:** 12 January 2027
+- **Apply here:** [QMUL Jobs: KTP Postdoctoral Research Associate](https://qmul-jobs.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/3/opp/12428-KTP-Postdoctoral-Research-Associate/en-GB)
+- **Informal enquiries:** Mona Jaber (m.jaber@qmul.ac.uk)
+
+<br>
+
 <p style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: bold;">Open Position: Fully Funded PhD Studentship (Deadline: 1 December 2026)</p>
 
 **Project:** Generative 3D Cell Morphable Model for Blood-Cell Morphodynamics
