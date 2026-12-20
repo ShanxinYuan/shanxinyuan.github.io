@@ -20,7 +20,7 @@ social: true  # includes social icons at the bottom of the page
 ---
 
 
-I am a Lecturer in Digital Environment at <a href="http://www.eecs.qmul.ac.uk/">School of Electronic Engineering and Computer Science</a>, <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>, where I lead the **Motion and Deformation Lab**. I received my PhD from Imperial College London, where I worked on hand pose estimation.
+I am a Lecturer in Digital Environment at <a href="http://www.eecs.qmul.ac.uk/">School of Electronic Engineering and Computer Science</a>, <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>, where I lead the **Motion and Deformation AI Lab**. I received my PhD from Imperial College London, where I worked on hand pose estimation.
 
 My research aims to perceive, model and predict **deformable 3D structures in motion**, from human bodies, faces and hands to biological cells, and to transfer these models to robots. My research interests include:
 
