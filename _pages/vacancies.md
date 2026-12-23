@@ -69,6 +69,34 @@ We welcome candidates with an MSc or PhD in Machine Learning, Data Science, Comp
 
 <br>
 
+<p style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: bold;">Open Position: BBSRC Fully Funded PhD Studentship in AI for Osteocyte Networks (Deadline: 19 January 2027)</p>
+
+**Project:** Reading the Bone: AI Prediction of Mechanics and Gene Expression from Osteocyte Networks
+
+Osteocytes form a vast interconnected and mechanosensitive network buried within our bones, on the same order of complexity as the neurons in our brain. Despite this, we know much less about how this network works, or how it fails in old age. This project will use multi-modal, multi-omics spatial datasets to develop machine learning models of this complexity, with the goal of shedding new light on this understudied network. The studentship is part of the QMUL BBSRC Doctoral Focal Award (DFA) in Advanced AI for Multi-modal Spatial Biology, based at Queen Mary's Digital Environment Research Institute (DERI).
+
+**Research areas:**
+
+- Machine Learning and Multi-modal AI
+- Spatial Biology and Multi-omics
+- Osteocyte Networks and Bone Mechanics
+- Gene Expression Prediction
+
+**Key details:**
+
+- **Funding:** Four-year studentship covering full tuition fees plus a tax-free stipend at the UKRI minimum rate (£23,805 for 2026/27, including London weighting), and a research training support grant of up to £20,000.
+- **Eligibility:** Both home and overseas applicants are welcome. Up to 30% of studentship offers are allocated to overseas applicants, whose full tuition fees are covered. Visa costs and the Immigration Health Surcharge are not covered.
+- **Background:** An MSc or MRes (Merit or Distinction) in Computer Science, Bioinformatics, Computational Biology, Biology, Chemistry or a related field. Applicants with a first-class BSc and equivalent research experience may also be considered. Programming skills (e.g. Python, R or C++) are highly desirable.
+- **Supervisors:** Dr Stefaan Verbruggen (primary supervisor) and Dr Shanxin Yuan (second supervisor)
+- **Application deadline:** 19 January 2027
+- **Start date:** September 2027
+- **Contact:** s.verbruggen@qmul.ac.uk, shanxin.yuan@qmul.ac.uk
+- **Details and application:** [QMUL project page](https://www.qmul.ac.uk/fmd/bbsrc-dfa-in-advanced-ai-for-multi-modal-spatial-biology/project-catalogue/bbsrc-dfa202702/)
+
+Prospective applicants are encouraged to get in touch to discuss the project before submitting a formal application.
+
+<br>
+
 <p style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: bold;">Open Position: Fully Funded PhD Studentship (Deadline: 1 December 2026)</p>
 
 **Project:** Generative 3D Cell Morphable Model for Blood-Cell Morphodynamics
